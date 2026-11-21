@@ -100,7 +100,7 @@ This curated list contains 23 best-of lists with a total of 33K stars grouped in
 </details>
 <details><summary>Show 3 hidden projects...</summary>
 
-* <b>[best-of-web-python](https://github.com/ml-tooling/best-of-web-python) ⭐ 2,785 | 🐛 30 | 📅 2026-11-19</b> (🥇11 ·  ⭐ 2.6K · 💀) - A ranked list of awesome python libraries for web.. <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code>
+* <b>[best-of-web-python](https://github.com/ml-tooling/best-of-web-python) ⭐ 2,784 | 🐛 29 | 📅 2026-11-20</b> (🥇11 ·  ⭐ 2.6K · 💀) - A ranked list of awesome python libraries for web.. <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code>
 * <b>[best-of-react](https://github.com/lukasmasuch/best-of-react) ⭐ 1,079 | 🐛 23 | 📅 2025-08-28</b> (🥈9 ·  ⭐ 890 · 💀) - A ranked list of awesome React open-source libraries and tools... <code><img src="https://cdn.icon-icons.com/icons2/2108/PNG/512/javascript_icon_130900.png" style="display:inline;" width="13" height="13"></code>
 * <b>[best-of-vue](https://github.com/fkromer/best-of-vue)</b> (🥉5 ·  ⭐ 6 · 💀) - List of automatically rated Vue projects. <code><img src="https://cdn.icon-icons.com/icons2/2108/PNG/512/javascript_icon_130900.png" style="display:inline;" width="13" height="13"></code>
 
@@ -126,9 +126,9 @@ This curated list contains 23 best-of lists with a total of 33K stars grouped in
 
 *Best-of lists about Robots or other topics related to robot development.*
 
-<details><summary><b><a href="https://github.com/knmcguire/best-of-robot-simulators">best-of-robot-simulators</a></b> (🥇10 ·  ⭐ 1.5K · 🐣) - A Best-of-list of Robot Simulators, re-generated..</summary>
+<details><summary><b><a href="https://github.com/knmcguire/best-of-robot-simulators">best-of-robot-simulators</a></b> (🥇11 ·  ⭐ 1.5K · 🐣) - A Best-of-list of Robot Simulators, re-generated..</summary>
 
-* [GitHub](https://github.com/knmcguire/best-of-robot-simulators) ⭐ 1,508 | 🐛 22 | 📅 2026-11-19 (👨‍💻 20 · 🔀 120):
+* [GitHub](https://github.com/knmcguire/best-of-robot-simulators) ⭐ 1,508 | 🐛 22 | 📅 2026-11-19 (👨‍💻 23 · 🔀 120):
 
   ```
   git clone https://github.com/knmcguire/best-of-robot-simulators
@@ -162,7 +162,7 @@ This curated list contains 23 best-of lists with a total of 33K stars grouped in
 
 <details><summary>Show 1 hidden projects...</summary>
 
-* <b>[best-of-python-dev](https://github.com/ml-tooling/best-of-python-dev) ⭐ 1,320 | 🐛 36 | 🌐 Python | 📅 2026-11-19</b> (🥇10 ·  ⭐ 1.2K · 💀) - A ranked list of awesome python developer tools and.. <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code>
+* <b>[best-of-python-dev](https://github.com/ml-tooling/best-of-python-dev) ⭐ 1,320 | 🐛 35 | 🌐 Python | 📅 2026-11-20</b> (🥇10 ·  ⭐ 1.2K · 💀) - A ranked list of awesome python developer tools and.. <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code>
 
 </details>
 <br>
@@ -184,7 +184,7 @@ This curated list contains 23 best-of lists with a total of 33K stars grouped in
 </details>
 <details><summary>Show 1 hidden projects...</summary>
 
-* <b>[best-of-digital-gardens](https://github.com/lyz-code/best-of-digital-gardens) ⭐ 613 | 🐛 5 | 🌐 Shell | 📅 2026-11-20</b> (🥉8 ·  ⭐ 26 · 💀) - Ranked list of awesome digital gardens / second brains.
+* <b>[best-of-digital-gardens](https://github.com/lyz-code/best-of-digital-gardens) ⭐ 614 | 🐛 5 | 🌐 Shell | 📅 2026-11-20</b> (🥉8 ·  ⭐ 26 · 💀) - Ranked list of awesome digital gardens / second brains.
 
 </details>
 <br>
@@ -206,7 +206,7 @@ This curated list contains 23 best-of lists with a total of 33K stars grouped in
 </details>
 <details><summary>Show 1 hidden projects...</summary>
 
-* <b>[best-of-python](https://github.com/ml-tooling/best-of-python) ⭐ 4,662 | 🐛 62 | 📅 2026-11-19</b> (🥇11 ·  ⭐ 3.6K · 💀) - A ranked list of awesome Python open-source libraries and.. <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code>
+* <b>[best-of-python](https://github.com/ml-tooling/best-of-python) ⭐ 4,660 | 🐛 61 | 📅 2026-11-20</b> (🥇11 ·  ⭐ 3.6K · 💀) - A ranked list of awesome Python open-source libraries and.. <code><img src="https://www.python.org/static/favicon.ico" style="display:inline;" width="13" height="13"></code>
 
 </details>
 <br>
@@ -256,7 +256,7 @@ This curated list contains 23 best-of lists with a total of 33K stars grouped in
 </details>
 <details><summary>Show 1 hidden projects...</summary>
 
-* <b>[thumbor/awesome-thumbor](https://github.com/thumbor/awesome-thumbor) ⭐ 81 | 🐛 5 | 🌐 Makefile | 📅 2026-11-20</b> (🥇7 ·  ⭐ 73 · 💀) - Everything thumbor, awesomely curated & updated weekly.
+* <b>[thumbor/awesome-thumbor](https://github.com/thumbor/awesome-thumbor) ⭐ 81 | 🐛 6 | 🌐 Makefile | 📅 2026-11-21</b> (🥇7 ·  ⭐ 73 · 💀) - Everything thumbor, awesomely curated & updated weekly.
 
 </details>
 
@@ -264,7 +264,7 @@ This curated list contains 23 best-of lists with a total of 33K stars grouped in
 
 ## Related Resources
 
-* [**Awesome**](https://github.com/sindresorhus/awesome) ⭐ 539,822 | 🐛 103 | 📅 2026-09-02: Awesome lists about all kinds of interesting topics
+* [**Awesome**](https://github.com/sindresorhus/awesome) ⭐ 540,295 | 🐛 103 | 📅 2026-09-02: Awesome lists about all kinds of interesting topics
 
 ## Contribution
 
@@ -283,4 +283,4 @@ For more information on how to add or update projects, please read the [contribu
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-20._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-21._

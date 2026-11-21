@@ -215,11 +215,11 @@
                 "id": 327002257,
                 "language": null,
                 "license": "CC-BY-SA-4.0",
-                "last_commit": "2026-11-19T23:15:42Z",
-                "open_issues": 30,
+                "last_commit": "2026-11-20T15:44:10Z",
+                "open_issues": 29,
                 "owner": "ml-tooling",
                 "repo": "best-of-web-python",
-                "stars": 2785,
+                "stars": 2784,
                 "topics": [
                   "api",
                   "awesome",
@@ -337,8 +337,8 @@
                 "id": 327929724,
                 "language": "Python",
                 "license": "CC-BY-SA-4.0",
-                "last_commit": "2026-11-19T22:26:27Z",
-                "open_issues": 36,
+                "last_commit": "2026-11-20T15:43:21Z",
+                "open_issues": 35,
                 "owner": "ml-tooling",
                 "repo": "best-of-python-dev",
                 "stars": 1320,
@@ -421,7 +421,7 @@
                 "open_issues": 5,
                 "owner": "lyz-code",
                 "repo": "best-of-digital-gardens",
-                "stars": 613,
+                "stars": 614,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:21.323Z"
@@ -475,11 +475,11 @@
                 "id": 328766021,
                 "language": null,
                 "license": "CC-BY-SA-4.0",
-                "last_commit": "2026-11-19T13:26:04Z",
-                "open_issues": 62,
+                "last_commit": "2026-11-20T15:44:51Z",
+                "open_issues": 61,
                 "owner": "lukasmasuch",
                 "repo": "best-of-python",
-                "stars": 4662,
+                "stars": 4660,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -650,8 +650,8 @@
                 "id": 451259065,
                 "language": "Makefile",
                 "license": "CC-BY-SA-4.0",
-                "last_commit": "2026-11-20T11:14:30Z",
-                "open_issues": 5,
+                "last_commit": "2026-11-21T01:08:12Z",
+                "open_issues": 6,
                 "owner": "thumbor",
                 "repo": "awesome-thumbor",
                 "stars": 81,
@@ -669,7 +669,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-20T14:20:54.995Z",
+    "last_updated": "2026-11-21T13:42:06.690Z",
     "original_repository_info": {
       "archived": false,
       "description": "🏆  Discover best-of lists with awesome open-source projects on all kinds of topics.",
@@ -677,8 +677,8 @@
       "id": 322399089,
       "language": null,
       "license": "CC-BY-SA-4.0",
-      "last_commit": "2026-11-20T00:32:50Z",
-      "open_issues": 28,
+      "last_commit": "2026-11-20T15:44:31Z",
+      "open_issues": 27,
       "owner": "best-of-lists",
       "repo": "best-of",
       "stars": 1920,
@@ -691,7 +691,7 @@
         "lists"
       ]
     },
-    "original_repository_sha": "6931a3b886322b0e234a453c9c08df9b55003633",
+    "original_repository_sha": "1cd88f10ebb2ef8d23cbf485213fc2d0a0f61f83",
     "enhanced_repository": "enhansome/enhansome-best-of",
     "enhanced_repository_description": null,
     "title": "Awesome best of with stars"
