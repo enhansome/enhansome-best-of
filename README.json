@@ -21,7 +21,7 @@
                 "open_issues": 61,
                 "owner": "lukasmasuch",
                 "repo": "best-of-ml-python",
-                "stars": 23878,
+                "stars": 23879,
                 "topics": [
                   "automl",
                   "chatgpt",
@@ -93,7 +93,7 @@
                 "open_issues": 5,
                 "owner": "taranjeet",
                 "repo": "awesome-gpts",
-                "stars": 1380,
+                "stars": 1379,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -164,7 +164,7 @@
                 "open_issues": 97,
                 "owner": "e-tornike",
                 "repo": "best-of-ml-rust",
-                "stars": 530,
+                "stars": 529,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:21.323Z"
@@ -261,7 +261,7 @@
                 "open_issues": 23,
                 "owner": "lukasmasuch",
                 "repo": "best-of-react",
-                "stars": 1079,
+                "stars": 1080,
                 "topics": [
                   "ant-design",
                   "awesome",
@@ -417,7 +417,7 @@
                 "id": 484127372,
                 "language": "Shell",
                 "license": "CC-BY-SA-4.0",
-                "last_commit": "2026-11-22T23:31:40Z",
+                "last_commit": "2026-11-24T03:57:28Z",
                 "open_issues": 5,
                 "owner": "lyz-code",
                 "repo": "best-of-digital-gardens",
@@ -476,7 +476,7 @@
                 "language": null,
                 "license": "CC-BY-SA-4.0",
                 "last_commit": "2026-11-20T15:44:51Z",
-                "open_issues": 61,
+                "open_issues": 62,
                 "owner": "lukasmasuch",
                 "repo": "best-of-python",
                 "stars": 4663,
@@ -650,7 +650,7 @@
                 "id": 451259065,
                 "language": "Makefile",
                 "license": "CC-BY-SA-4.0",
-                "last_commit": "2026-11-23T00:37:06Z",
+                "last_commit": "2026-11-24T04:40:43Z",
                 "open_issues": 6,
                 "owner": "thumbor",
                 "repo": "awesome-thumbor",
@@ -669,7 +669,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-23T16:28:55.112Z",
+    "last_updated": "2026-11-24T16:24:10.954Z",
     "original_repository_info": {
       "archived": false,
       "description": "🏆  Discover best-of lists with awesome open-source projects on all kinds of topics.",
