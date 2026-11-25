@@ -21,7 +21,7 @@
                 "open_issues": 61,
                 "owner": "lukasmasuch",
                 "repo": "best-of-ml-python",
-                "stars": 23879,
+                "stars": 23880,
                 "topics": [
                   "automl",
                   "chatgpt",
@@ -59,7 +59,7 @@
                 "language": null,
                 "license": "CC-BY-SA-4.0",
                 "last_commit": "2024-06-28T01:43:05Z",
-                "open_issues": 110,
+                "open_issues": 111,
                 "owner": "jrieke",
                 "repo": "best-of-streamlit",
                 "stars": 1418,
@@ -122,7 +122,7 @@
                 "open_issues": 21,
                 "owner": "ml-tooling",
                 "repo": "best-of-jupyter",
-                "stars": 1248,
+                "stars": 1249,
                 "topics": [
                   "awesome",
                   "best-of",
@@ -261,7 +261,7 @@
                 "open_issues": 23,
                 "owner": "lukasmasuch",
                 "repo": "best-of-react",
-                "stars": 1080,
+                "stars": 1081,
                 "topics": [
                   "ant-design",
                   "awesome",
@@ -311,7 +311,7 @@
             "open_issues": 23,
             "owner": "knmcguire",
             "repo": "best-of-robot-simulators",
-            "stars": 1509,
+            "stars": 1508,
             "topics": []
           },
           "title": "best-of-robot-simulators",
@@ -338,10 +338,10 @@
                 "language": "Python",
                 "license": "CC-BY-SA-4.0",
                 "last_commit": "2026-11-20T15:43:21Z",
-                "open_issues": 35,
+                "open_issues": 36,
                 "owner": "ml-tooling",
                 "repo": "best-of-python-dev",
-                "stars": 1320,
+                "stars": 1321,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -393,7 +393,7 @@
             "open_issues": 84,
             "owner": "mkdocs",
             "repo": "catalog",
-            "stars": 1818,
+            "stars": 1819,
             "topics": [
               "best-of",
               "best-of-list",
@@ -417,7 +417,7 @@
                 "id": 484127372,
                 "language": "Shell",
                 "license": "CC-BY-SA-4.0",
-                "last_commit": "2026-11-24T03:57:28Z",
+                "last_commit": "2026-11-25T02:13:45Z",
                 "open_issues": 5,
                 "owner": "lyz-code",
                 "repo": "best-of-digital-gardens",
@@ -476,10 +476,10 @@
                 "language": null,
                 "license": "CC-BY-SA-4.0",
                 "last_commit": "2026-11-20T15:44:51Z",
-                "open_issues": 62,
+                "open_issues": 63,
                 "owner": "lukasmasuch",
                 "repo": "best-of-python",
-                "stars": 4663,
+                "stars": 4664,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -650,8 +650,8 @@
                 "id": 451259065,
                 "language": "Makefile",
                 "license": "CC-BY-SA-4.0",
-                "last_commit": "2026-11-24T04:40:43Z",
-                "open_issues": 6,
+                "last_commit": "2026-11-25T03:25:12Z",
+                "open_issues": 7,
                 "owner": "thumbor",
                 "repo": "awesome-thumbor",
                 "stars": 81,
@@ -669,7 +669,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-24T16:24:10.954Z",
+    "last_updated": "2026-11-25T16:02:34.321Z",
     "original_repository_info": {
       "archived": false,
       "description": "🏆  Discover best-of lists with awesome open-source projects on all kinds of topics.",
@@ -681,7 +681,7 @@
       "open_issues": 27,
       "owner": "best-of-lists",
       "repo": "best-of",
-      "stars": 1920,
+      "stars": 1921,
       "topics": [
         "awesome",
         "awesome-list",
