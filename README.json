@@ -219,7 +219,7 @@
                 "open_issues": 30,
                 "owner": "ml-tooling",
                 "repo": "best-of-web-python",
-                "stars": 2785,
+                "stars": 2784,
                 "topics": [
                   "api",
                   "awesome",
@@ -393,7 +393,7 @@
             "open_issues": 85,
             "owner": "mkdocs",
             "repo": "catalog",
-            "stars": 1821,
+            "stars": 1822,
             "topics": [
               "best-of",
               "best-of-list",
@@ -417,7 +417,7 @@
                 "id": 484127372,
                 "language": "Shell",
                 "license": "CC-BY-SA-4.0",
-                "last_commit": "2026-11-28T01:21:10Z",
+                "last_commit": "2026-11-28T23:34:54Z",
                 "open_issues": 5,
                 "owner": "lyz-code",
                 "repo": "best-of-digital-gardens",
@@ -479,7 +479,7 @@
                 "open_issues": 65,
                 "owner": "lukasmasuch",
                 "repo": "best-of-python",
-                "stars": 4665,
+                "stars": 4664,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -650,7 +650,7 @@
                 "id": 451259065,
                 "language": "Makefile",
                 "license": "CC-BY-SA-4.0",
-                "last_commit": "2026-11-28T09:30:09Z",
+                "last_commit": "2026-11-29T01:10:41Z",
                 "open_issues": 5,
                 "owner": "thumbor",
                 "repo": "awesome-thumbor",
@@ -669,7 +669,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:30:46.703Z",
+    "last_updated": "2026-11-29T14:32:37.297Z",
     "original_repository_info": {
       "archived": false,
       "description": "🏆  Discover best-of lists with awesome open-source projects on all kinds of topics.",
@@ -681,7 +681,7 @@
       "open_issues": 28,
       "owner": "best-of-lists",
       "repo": "best-of",
-      "stars": 1920,
+      "stars": 1921,
       "topics": [
         "awesome",
         "awesome-list",
