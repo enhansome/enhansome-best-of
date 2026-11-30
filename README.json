@@ -21,7 +21,7 @@
                 "open_issues": 63,
                 "owner": "lukasmasuch",
                 "repo": "best-of-ml-python",
-                "stars": 23884,
+                "stars": 23885,
                 "topics": [
                   "automl",
                   "chatgpt",
@@ -93,7 +93,7 @@
                 "open_issues": 5,
                 "owner": "taranjeet",
                 "repo": "awesome-gpts",
-                "stars": 1380,
+                "stars": 1379,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -311,7 +311,7 @@
             "open_issues": 23,
             "owner": "knmcguire",
             "repo": "best-of-robot-simulators",
-            "stars": 1508,
+            "stars": 1509,
             "topics": []
           },
           "title": "best-of-robot-simulators",
@@ -393,7 +393,7 @@
             "open_issues": 85,
             "owner": "mkdocs",
             "repo": "catalog",
-            "stars": 1822,
+            "stars": 1823,
             "topics": [
               "best-of",
               "best-of-list",
@@ -417,7 +417,7 @@
                 "id": 484127372,
                 "language": "Shell",
                 "license": "CC-BY-SA-4.0",
-                "last_commit": "2026-11-28T23:34:54Z",
+                "last_commit": "2026-11-29T23:58:09Z",
                 "open_issues": 5,
                 "owner": "lyz-code",
                 "repo": "best-of-digital-gardens",
@@ -479,7 +479,7 @@
                 "open_issues": 65,
                 "owner": "lukasmasuch",
                 "repo": "best-of-python",
-                "stars": 4664,
+                "stars": 4665,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -650,8 +650,8 @@
                 "id": 451259065,
                 "language": "Makefile",
                 "license": "CC-BY-SA-4.0",
-                "last_commit": "2026-11-29T01:10:41Z",
-                "open_issues": 5,
+                "last_commit": "2026-11-30T01:50:27Z",
+                "open_issues": 6,
                 "owner": "thumbor",
                 "repo": "awesome-thumbor",
                 "stars": 81,
@@ -669,7 +669,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T14:32:37.297Z",
+    "last_updated": "2026-11-30T17:25:44.216Z",
     "original_repository_info": {
       "archived": false,
       "description": "🏆  Discover best-of lists with awesome open-source projects on all kinds of topics.",
@@ -681,7 +681,7 @@
       "open_issues": 28,
       "owner": "best-of-lists",
       "repo": "best-of",
-      "stars": 1921,
+      "stars": 1922,
       "topics": [
         "awesome",
         "awesome-list",
