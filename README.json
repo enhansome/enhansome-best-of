@@ -62,7 +62,7 @@
                 "open_issues": 112,
                 "owner": "jrieke",
                 "repo": "best-of-streamlit",
-                "stars": 1418,
+                "stars": 1419,
                 "topics": [
                   "best-of",
                   "best-of-list",
@@ -341,7 +341,7 @@
                 "open_issues": 37,
                 "owner": "ml-tooling",
                 "repo": "best-of-python-dev",
-                "stars": 1322,
+                "stars": 1321,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -417,7 +417,7 @@
                 "id": 484127372,
                 "language": "Shell",
                 "license": "CC-BY-SA-4.0",
-                "last_commit": "2026-11-29T23:58:09Z",
+                "last_commit": "2026-12-01T08:30:26Z",
                 "open_issues": 5,
                 "owner": "lyz-code",
                 "repo": "best-of-digital-gardens",
@@ -578,7 +578,7 @@
                 "open_issues": 25,
                 "owner": "lukasmasuch",
                 "repo": "best-of-crypto",
-                "stars": 552,
+                "stars": 553,
                 "topics": [
                   "altcoin",
                   "awesome",
@@ -650,8 +650,8 @@
                 "id": 451259065,
                 "language": "Makefile",
                 "license": "CC-BY-SA-4.0",
-                "last_commit": "2026-11-30T01:50:27Z",
-                "open_issues": 6,
+                "last_commit": "2026-12-01T12:54:03Z",
+                "open_issues": 5,
                 "owner": "thumbor",
                 "repo": "awesome-thumbor",
                 "stars": 81,
@@ -669,7 +669,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T17:25:44.216Z",
+    "last_updated": "2026-12-02T00:20:28.039Z",
     "original_repository_info": {
       "archived": false,
       "description": "🏆  Discover best-of lists with awesome open-source projects on all kinds of topics.",
